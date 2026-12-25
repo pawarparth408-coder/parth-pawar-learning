@@ -1,15 +1,5 @@
 # Application Question
 
-1. What is the main purpose of this application ?
-2. how does the user registration process works?
-3. What is Jira?
-4. How to update task and report bugs ?
-5. What is Tenant key ?
-6. How to use Tenant key ?
-7. What is product task ?
-8. What is execution task ?
-9. What is Security mechanism.
-10. What is KMS and DEV ?
 
 
 | # | Where            | Question (what / why)                                                | Answer | Source |
